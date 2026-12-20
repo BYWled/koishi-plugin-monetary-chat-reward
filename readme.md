@@ -7,7 +7,7 @@
 <p align="center">
 	<a href="https://www.npmjs.com/package/koishi-plugin-monetary-chat-reward"><img src="https://img.shields.io/npm/v/koishi-plugin-monetary-chat-reward?style=for-the-badge&logo=npm" alt="npm" /></a>
 	<a href="https://github.com/BYWled/koishi-plugin-monetary-chat-reward"><img src="https://img.shields.io/github/stars/BYWled/koishi-plugin-monetary-chat-reward?style=for-the-badge&logo=github" alt="GitHub Stars" /></a>
-	<a href="https://github.com/BYWled/koishi-plugin-monetary-chat-reward/blob/main/LICENSE"><img src="https://img.shields.io/badge/License-MIT-blue?style=for-the-badge" alt="MIT License" /></a>
+	<a href="LICENSE"><img src="https://img.shields.io/badge/License-MITNC--1.0-red?style=for-the-badge" alt="MITNC-1.0 License" /></a>
 </p>
 
 <p align="center">
@@ -115,4 +115,4 @@
 
 ## 📄 License
 
-[MIT](https://github.com/BYWled/koishi-plugin-monetary-chat-reward/blob/main/LICENSE)
+[MITNC-1.0](LICENSE)（MIT + NO CLAUDE License，SPDX: `LicenseRef-MITNC-1.0`）
